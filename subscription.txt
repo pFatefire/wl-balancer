@@ -59,27 +59,6 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "smallyak.com"
-          },
-          "wsSettings": {
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
             "serverName": "smallyak.com",
             "fingerprint": "edge",
             "alpn": [
@@ -91,133 +70,7 @@
             "path": "/api/v2/events"
           }
         },
-        "tag": "bal-1-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "smallyak.com",
-            "fingerprint": "ios",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "smallyak.com",
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "smallyak.com",
-            "fingerprint": "ios"
-          },
-          "wsSettings": {
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "smallyak.com",
-            "fingerprint": "chrome",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "smallyak.com",
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "smallyak.com",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "smallyak.com",
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 2053,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "smallyak.com",
-            "fingerprint": "android",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "smallyak.com",
-            "path": "/api/v2/events"
-          }
-        },
-        "tag": "bal-1-7"
+        "tag": "bal-1-1"
       },
       {
         "protocol": "vless",
@@ -243,6 +96,155 @@
             "path": "/api/v2/events"
           }
         },
+        "tag": "bal-1-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 2053,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "fingerprint": "qq",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "smallyak.com",
+            "path": "/api/v2/events"
+          }
+        },
+        "tag": "bal-1-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 2053,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "fingerprint": "chrome",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "smallyak.com",
+            "path": "/api/v2/events"
+          }
+        },
+        "tag": "bal-1-4"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 2053,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "fingerprint": "android",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "smallyak.com",
+            "path": "/api/v2/events"
+          }
+        },
+        "tag": "bal-1-5"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 2053,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "smallyak.com",
+            "path": "/api/v2/events"
+          }
+        },
+        "tag": "bal-1-6"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 2053,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "fingerprint": "android"
+          },
+          "wsSettings": {
+            "path": "/api/v2/events"
+          }
+        },
+        "tag": "bal-1-7"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "79.174.92.101",
+          "port": 443,
+          "id": "385be406-5896-48fc-ad87-9db8da9a0e71",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "wh.ducksapi.com",
+            "fingerprint": "firefox"
+          },
+          "xhttpSettings": {
+            "host": "wh.ducksapi.com",
+            "path": "/stream",
+            "mode": "stream-one"
+          }
+        },
         "tag": "bal-1-8"
       },
       {
@@ -259,31 +261,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari"
-          },
-          "xhttpSettings": {
-            "host": "dearsail.com",
-            "path": "/api/v1/upload",
-            "mode": "auto"
-          }
-        },
-        "tag": "bal-1-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 443,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dearsail.com",
-            "fingerprint": "firefox"
+            "fingerprint": "ios"
           },
           "xhttpSettings": {
             "host": "dearsail.com",
@@ -330,6 +308,30 @@
             }
           }
         },
+        "tag": "bal-1-9"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 443,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "dearsail.com",
+            "fingerprint": "safari"
+          },
+          "xhttpSettings": {
+            "host": "dearsail.com",
+            "path": "/api/v1/upload",
+            "mode": "auto"
+          }
+        },
         "tag": "bal-1-10"
       },
       {
@@ -346,7 +348,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios"
+            "fingerprint": "chrome"
           },
           "xhttpSettings": {
             "host": "dearsail.com",
@@ -409,51 +411,12 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari"
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
             "host": "dearsail.com",
             "path": "/api/v1/upload",
-            "mode": "auto",
-            "extra": {
-              "host": "",
-              "path": "",
-              "mode": "",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": false,
-              "xPaddingKey": "",
-              "xPaddingHeader": "",
-              "xPaddingPlacement": "",
-              "xPaddingMethod": "",
-              "uplinkHTTPMethod": "",
-              "sessionIDPlacement": "",
-              "sessionIDKey": "",
-              "sessionIDTable": "",
-              "sessionIDLength": "0",
-              "seqPlacement": "",
-              "seqKey": "",
-              "uplinkDataPlacement": "",
-              "uplinkDataKey": "",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": false,
-              "scMaxEachPostBytes": "1000000",
-              "scMinPostsIntervalMs": "30",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "0",
-              "serverMaxHeaderBytes": 0,
-              "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
-                "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "0",
-                "hMaxReusableSecs": "0",
-                "hKeepAlivePeriod": 0
-              },
-              "downloadSettings": null,
-              "extra": null
-            }
+            "mode": "auto"
           }
         },
         "tag": "bal-1-12"
@@ -472,55 +435,12 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "qq"
           },
           "xhttpSettings": {
             "host": "dearsail.com",
             "path": "/api/v1/upload",
-            "mode": "auto",
-            "extra": {
-              "host": "",
-              "path": "",
-              "mode": "",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": false,
-              "xPaddingKey": "",
-              "xPaddingHeader": "",
-              "xPaddingPlacement": "",
-              "xPaddingMethod": "",
-              "uplinkHTTPMethod": "",
-              "sessionIDPlacement": "",
-              "sessionIDKey": "",
-              "sessionIDTable": "",
-              "sessionIDLength": "0",
-              "seqPlacement": "",
-              "seqKey": "",
-              "uplinkDataPlacement": "",
-              "uplinkDataKey": "",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": false,
-              "scMaxEachPostBytes": "1000000",
-              "scMinPostsIntervalMs": "30",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "0",
-              "serverMaxHeaderBytes": 0,
-              "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
-                "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "0",
-                "hMaxReusableSecs": "0",
-                "hKeepAlivePeriod": 0
-              },
-              "downloadSettings": null,
-              "extra": null
-            }
+            "mode": "auto"
           }
         },
         "tag": "bal-1-13"
@@ -539,35 +459,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios"
-          },
-          "xhttpSettings": {
-            "host": "dearsail.com",
-            "path": "/api/v1/upload",
-            "mode": "auto"
-          }
-        },
-        "tag": "bal-1-14"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "185.86.145.118",
-          "port": 443,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dearsail.com",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "qq"
           },
           "xhttpSettings": {
             "host": "dearsail.com",
@@ -612,6 +504,30 @@
               "downloadSettings": null,
               "extra": null
             }
+          }
+        },
+        "tag": "bal-1-14"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "185.86.145.118",
+          "port": 443,
+          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "dearsail.com",
+            "fingerprint": "chrome"
+          },
+          "xhttpSettings": {
+            "host": "dearsail.com",
+            "path": "/api/v1/upload",
+            "mode": "auto"
           }
         },
         "tag": "bal-1-15"
@@ -633,7 +549,6 @@
             "fingerprint": "firefox"
           },
           "xhttpSettings": {
-            "host": "dearsail.com",
             "path": "/api/v1/upload",
             "mode": "auto"
           }
@@ -643,22 +558,21 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "185.86.145.118",
+          "address": "209.200.246.148",
           "port": 443,
-          "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+          "id": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
           "encryption": "none",
-          "level": 8
+          "level": 8,
+          "flow": "xtls-rprx-vision"
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dearsail.com",
-            "fingerprint": "safari"
-          },
-          "xhttpSettings": {
-            "path": "/api/v1/upload",
-            "mode": "auto"
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
+            "shortId": "f98843107912e782"
           }
         },
         "tag": "bal-1-17"
@@ -678,7 +592,6 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
             "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
             "shortId": "f98843107912e782"
           }
@@ -700,6 +613,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
+            "fingerprint": "chrome",
             "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
             "shortId": "f98843107912e782"
           }
@@ -721,78 +635,12 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
+            "fingerprint": "random",
             "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
             "shortId": "f98843107912e782"
           }
         },
         "tag": "bal-1-20"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "209.200.246.148",
-          "port": 443,
-          "id": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
-            "shortId": "f98843107912e782"
-          }
-        },
-        "tag": "bal-1-21"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "45.90.59.15",
-          "port": 443,
-          "id": "3950b45e-740d-4dca-ac95-505ec8534592",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-            "shortId": "19253fae84102271"
-          }
-        },
-        "tag": "bal-1-22"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "45.90.59.15",
-          "port": 443,
-          "id": "3950b45e-740d-4dca-ac95-505ec8534592",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-            "shortId": "19253fae84102271"
-          }
-        },
-        "tag": "bal-1-23"
       },
       {
         "protocol": "vless",
@@ -818,7 +666,7 @@
             "path": "/static/events/91b3d224a202/"
           }
         },
-        "tag": "bal-1-24"
+        "tag": "bal-1-21"
       },
       {
         "protocol": "vless",
@@ -835,6 +683,84 @@
           "tlsSettings": {
             "serverName": "31.177.111.156",
             "fingerprint": "android",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "31.177.111.156",
+            "path": "/static/events/91b3d224a202/"
+          }
+        },
+        "tag": "bal-1-22"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "31.177.111.156",
+          "port": 443,
+          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "31.177.111.156",
+            "fingerprint": "qq",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "31.177.111.156",
+            "path": "/static/events/91b3d224a202/"
+          }
+        },
+        "tag": "bal-1-23"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "31.177.111.156",
+          "port": 443,
+          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "31.177.111.156",
+            "fingerprint": "safari",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "31.177.111.156",
+            "path": "/static/events/91b3d224a202/"
+          }
+        },
+        "tag": "bal-1-24"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "31.177.111.156",
+          "port": 443,
+          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "31.177.111.156",
+            "fingerprint": "chrome",
             "alpn": [
               "http/1.1"
             ]
@@ -988,84 +914,6 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "31.177.111.156",
-          "port": 443,
-          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "31.177.111.156",
-            "fingerprint": "qq",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "31.177.111.156",
-            "path": "/static/events/91b3d224a202/"
-          }
-        },
-        "tag": "bal-2-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "31.177.111.156",
-          "port": 443,
-          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "31.177.111.156",
-            "fingerprint": "safari",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "31.177.111.156",
-            "path": "/static/events/91b3d224a202/"
-          }
-        },
-        "tag": "bal-2-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "31.177.111.156",
-          "port": 443,
-          "id": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
-          "encryption": "none",
-          "level": 8
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "31.177.111.156",
-            "fingerprint": "chrome",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "host": "31.177.111.156",
-            "path": "/static/events/91b3d224a202/"
-          }
-        },
-        "tag": "bal-2-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
           "address": "185.86.145.43",
           "port": 7443,
           "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
@@ -1083,7 +931,7 @@
             "shortId": "190c27ae5f2e4d2c"
           }
         },
-        "tag": "bal-2-4"
+        "tag": "bal-2-1"
       },
       {
         "protocol": "vless",
@@ -1109,7 +957,7 @@
             "path": "/cdn/chunks/9SkueXpRPtSP"
           }
         },
-        "tag": "bal-2-5"
+        "tag": "bal-2-2"
       },
       {
         "protocol": "vless",
@@ -1135,7 +983,7 @@
             "path": "/cdn/chunks/9SkueXpRPtSP"
           }
         },
-        "tag": "bal-2-6"
+        "tag": "bal-2-3"
       },
       {
         "protocol": "vless",
@@ -1161,7 +1009,7 @@
             "path": "/cdn/chunks/9SkueXpRPtSP"
           }
         },
-        "tag": "bal-2-7"
+        "tag": "bal-2-4"
       },
       {
         "protocol": "vless",
@@ -1187,7 +1035,7 @@
             "path": "/cdn/chunks/9SkueXpRPtSP"
           }
         },
-        "tag": "bal-2-8"
+        "tag": "bal-2-5"
       },
       {
         "protocol": "vless",
@@ -1210,26 +1058,108 @@
             "spiderX": "/"
           }
         },
+        "tag": "bal-2-6"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "87.228.33.106",
+          "port": 443,
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "edge",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "/cdn/chunks/9SkueXpRPtSP"
+          }
+        },
+        "tag": "bal-2-7"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "87.228.33.106",
+          "port": 443,
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "firefox",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "/cdn/chunks/9SkueXpRPtSP"
+          }
+        },
+        "tag": "bal-2-8"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "87.228.33.106",
+          "port": 443,
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "safari",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "/cdn/chunks/9SkueXpRPtSP"
+          }
+        },
         "tag": "bal-2-9"
       },
       {
         "protocol": "vless",
         "settings": {
-          "address": "46.28.71.247",
+          "address": "87.228.33.106",
           "port": 443,
-          "id": "12c53e32-e589-47d6-b857-e4132294f767",
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-            "shortId": "0dfc23fe80778c00"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "android",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
           }
         },
         "tag": "bal-2-10"
@@ -1237,21 +1167,25 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "46.28.71.247",
+          "address": "87.228.33.106",
           "port": 443,
-          "id": "12c53e32-e589-47d6-b857-e4132294f767",
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-            "shortId": "0dfc23fe80778c00"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "edge",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
           }
         },
         "tag": "bal-2-11"
@@ -1259,23 +1193,80 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "46.28.71.247",
+          "address": "87.228.33.106",
           "port": 443,
-          "id": "12c53e32-e589-47d6-b857-e4132294f767",
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-            "shortId": "0dfc23fe80778c00"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "firefox",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
           }
         },
         "tag": "bal-2-12"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "87.228.33.106",
+          "port": 443,
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "ios",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
+          }
+        },
+        "tag": "bal-2-13"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "87.228.33.106",
+          "port": 443,
+          "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "rmjadz.tffee.com",
+            "fingerprint": "safari",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "host": "rmjadz.tffee.com",
+            "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
+          }
+        },
+        "tag": "bal-2-14"
       },
       {
         "protocol": "vless",
@@ -1300,27 +1291,7 @@
             "path": "/api/v4/media/session"
           }
         },
-        "tag": "bal-2-13"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "5.178.85.33",
-          "port": 443,
-          "id": "17213fe7-767f-40ad-8012-71721994ecd3",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vk.mensnewspaper.ru",
-            "fingerprint": "ios"
-          }
-        },
-        "tag": "bal-2-14"
+        "tag": "bal-2-15"
       },
       {
         "protocol": "vless",
@@ -1387,28 +1358,6 @@
             }
           }
         },
-        "tag": "bal-2-15"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "145.223.68.58",
-          "port": 443,
-          "id": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
-            "shortId": "a44ff7d2e80213c2"
-          }
-        },
         "tag": "bal-2-16"
       },
       {
@@ -1426,7 +1375,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
+            "fingerprint": "chrome",
             "publicKey": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
             "shortId": "a44ff7d2e80213c2"
           }
@@ -1448,6 +1397,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
             "publicKey": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
             "shortId": "a44ff7d2e80213c2"
           }
@@ -1457,9 +1407,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "85.90.197.220",
+          "address": "145.223.68.58",
           "port": 443,
-          "id": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+          "id": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1469,9 +1419,8 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
-            "shortId": "94acb54627612d43"
+            "publicKey": "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg",
+            "shortId": "a44ff7d2e80213c2"
           }
         },
         "tag": "bal-2-19"
@@ -1479,9 +1428,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "85.90.197.220",
-          "port": 443,
-          "id": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+          "address": "51.158.206.34",
+          "port": 23576,
+          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1490,10 +1439,10 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
-            "shortId": "94acb54627612d43"
+            "serverName": "fuck.rkn",
+            "fingerprint": "chrome",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01"
           }
         },
         "tag": "bal-2-20"
@@ -1501,9 +1450,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "82.118.16.187",
-          "port": 443,
-          "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+          "address": "51.158.206.26",
+          "port": 23576,
+          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1512,9 +1461,10 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-            "shortId": "cd6065902eea7a02"
+            "serverName": "fuck.rkn",
+            "fingerprint": "firefox",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01"
           }
         },
         "tag": "bal-2-21"
@@ -1522,9 +1472,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "82.118.16.187",
-          "port": 443,
-          "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+          "address": "51.158.206.26",
+          "port": 23576,
+          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1533,10 +1483,9 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-            "shortId": "cd6065902eea7a02"
+            "serverName": "fuck.rkn",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01"
           }
         },
         "tag": "bal-2-22"
@@ -1544,9 +1493,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "82.118.16.187",
-          "port": 443,
-          "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+          "address": "51.158.206.26",
+          "port": 23576,
+          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1555,10 +1504,10 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-            "shortId": "cd6065902eea7a02"
+            "serverName": "fuck.rkn",
+            "fingerprint": "chrome",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01"
           }
         },
         "tag": "bal-2-23"
@@ -1566,9 +1515,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "82.118.16.187",
-          "port": 443,
-          "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+          "address": "51.158.206.34",
+          "port": 23576,
+          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -1577,10 +1526,10 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-            "shortId": "cd6065902eea7a02"
+            "serverName": "fuck.rkn",
+            "fingerprint": "firefox",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01"
           }
         },
         "tag": "bal-2-24"
@@ -1600,7 +1549,6 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "fuck.rkn",
-            "fingerprint": "chrome",
             "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
             "shortId": "01"
           }
@@ -1700,7 +1648,7 @@
     "stats": {}
   },
   {
-    "remarks": "🚧 | Белые списки 3 | 25",
+    "remarks": "🚧 | Белые списки 3 | 16",
     "log": {
       "loglevel": "warning"
     },
@@ -1749,201 +1697,6 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "51.158.206.26",
-          "port": 23576,
-          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "fingerprint": "firefox",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "01"
-          }
-        },
-        "tag": "bal-3-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "51.158.206.26",
-          "port": 23576,
-          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "01"
-          }
-        },
-        "tag": "bal-3-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "51.158.206.26",
-          "port": 23576,
-          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "fingerprint": "chrome",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "01"
-          }
-        },
-        "tag": "bal-3-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "51.158.206.34",
-          "port": 23576,
-          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "fingerprint": "firefox",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "01"
-          }
-        },
-        "tag": "bal-3-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "51.158.206.34",
-          "port": 23576,
-          "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "01"
-          }
-        },
-        "tag": "bal-3-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "82.118.22.161",
-          "port": 443,
-          "id": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-            "shortId": "fa3ea655619a3e78"
-          }
-        },
-        "tag": "bal-3-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "82.118.22.161",
-          "port": 443,
-          "id": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "safari",
-            "publicKey": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-            "shortId": "fa3ea655619a3e78"
-          }
-        },
-        "tag": "bal-3-7"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "82.118.22.161",
-          "port": 443,
-          "id": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-            "shortId": "fa3ea655619a3e78"
-          }
-        },
-        "tag": "bal-3-8"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "82.118.22.161",
-          "port": 443,
-          "id": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-            "shortId": "fa3ea655619a3e78"
-          }
-        },
-        "tag": "bal-3-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
           "address": "150.251.113.34",
           "port": 443,
           "id": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
@@ -1960,7 +1713,7 @@
             "shortId": "150a627d15154cf2"
           }
         },
-        "tag": "bal-3-10"
+        "tag": "bal-3-1"
       },
       {
         "protocol": "vless",
@@ -1986,7 +1739,7 @@
             "path": "/useraction/metrics/7d59a48ab1bc/"
           }
         },
-        "tag": "bal-3-11"
+        "tag": "bal-3-2"
       },
       {
         "protocol": "vless",
@@ -2012,7 +1765,7 @@
             "path": "/useraction/metrics/7d59a48ab1bc/"
           }
         },
-        "tag": "bal-3-12"
+        "tag": "bal-3-3"
       },
       {
         "protocol": "vless",
@@ -2038,7 +1791,7 @@
             "path": "/useraction/metrics/7d59a48ab1bc/"
           }
         },
-        "tag": "bal-3-13"
+        "tag": "bal-3-4"
       },
       {
         "protocol": "vless",
@@ -2064,7 +1817,7 @@
             "path": "/useraction/metrics/7d59a48ab1bc/"
           }
         },
-        "tag": "bal-3-14"
+        "tag": "bal-3-5"
       },
       {
         "protocol": "vless",
@@ -2090,7 +1843,7 @@
             "path": "/useraction/metrics/7d59a48ab1bc/"
           }
         },
-        "tag": "bal-3-15"
+        "tag": "bal-3-6"
       },
       {
         "protocol": "vless",
@@ -2111,7 +1864,7 @@
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
           }
         },
-        "tag": "bal-3-16"
+        "tag": "bal-3-7"
       },
       {
         "protocol": "vless",
@@ -2131,7 +1884,7 @@
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
           }
         },
-        "tag": "bal-3-17"
+        "tag": "bal-3-8"
       },
       {
         "protocol": "vless",
@@ -2152,7 +1905,7 @@
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
           }
         },
-        "tag": "bal-3-18"
+        "tag": "bal-3-9"
       },
       {
         "protocol": "vless",
@@ -2173,7 +1926,7 @@
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
           }
         },
-        "tag": "bal-3-19"
+        "tag": "bal-3-10"
       },
       {
         "protocol": "vless",
@@ -2195,7 +1948,7 @@
             "shortId": "01"
           }
         },
-        "tag": "bal-3-20"
+        "tag": "bal-3-11"
       },
       {
         "protocol": "vless",
@@ -2217,7 +1970,7 @@
             "shortId": "896f52ba2cfca903"
           }
         },
-        "tag": "bal-3-21"
+        "tag": "bal-3-12"
       },
       {
         "protocol": "vless",
@@ -2239,7 +1992,7 @@
             "shortId": "896f52ba2cfca903"
           }
         },
-        "tag": "bal-3-22"
+        "tag": "bal-3-13"
       },
       {
         "protocol": "vless",
@@ -2261,7 +2014,7 @@
             "shortId": "896f52ba2cfca903"
           }
         },
-        "tag": "bal-3-23"
+        "tag": "bal-3-14"
       },
       {
         "protocol": "vless",
@@ -2283,7 +2036,7 @@
             "shortId": "896f52ba2cfca903"
           }
         },
-        "tag": "bal-3-24"
+        "tag": "bal-3-15"
       },
       {
         "protocol": "vless",
@@ -2305,7 +2058,7 @@
             "shortId": "01"
           }
         },
-        "tag": "bal-3-25"
+        "tag": "bal-3-16"
       },
       {
         "protocol": "freedom",
@@ -2393,167 +2146,6 @@
         {
           "type": "field",
           "balancerTag": "balancer-3",
-          "network": "tcp,udp"
-        }
-      ]
-    },
-    "stats": {}
-  },
-  {
-    "remarks": "🚧 | Белые списки 4 | 1",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "tag": "dns_out",
-      "queryStrategy": "UseIP",
-      "servers": [
-        {
-          "address": "8.8.8.8",
-          "skipFallback": false
-        }
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "mixed",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true,
-          "userLevel": 8
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic",
-            "fakedns"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "userLevel": 8
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "195.211.98.43",
-          "port": 443,
-          "id": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-            "shortId": "9c56fddf237e8eaf"
-          }
-        },
-        "tag": "bal-4-1"
-      },
-      {
-        "protocol": "freedom",
-        "settings": {},
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "settings": {},
-        "tag": "block"
-      }
-    ],
-    "burstObservatory": {
-      "subjectSelector": [
-        "bal-4-"
-      ],
-      "pingConfig": {
-        "connectivity": "",
-        "httpMethod": "HEAD",
-        "destination": "https://connectivitycheck.gstatic.com/generate_204",
-        "interval": "5s",
-        "sampling": 2,
-        "timeout": "5s"
-      }
-    },
-    "policy": {
-      "levels": {
-        "8": {
-          "handshake": 4,
-          "connIdle": 300,
-          "uplinkOnly": 1,
-          "downlinkOnly": 1
-        }
-      },
-      "system": {
-        "statsOutboundUplink": true,
-        "statsOutboundDownlink": true
-      }
-    },
-    "routing": {
-      "domainStrategy": "AsIs",
-      "balancers": [
-        {
-          "tag": "balancer-4",
-          "selector": [
-            "bal-4-"
-          ],
-          "strategy": {
-            "type": "leastLoad",
-            "settings": {
-              "expected": 2,
-              "maxRTT": "2s",
-              "tolerance": 0.3,
-              "baselines": [
-                "1s",
-                "2s",
-                "3s"
-              ]
-            }
-          },
-          "fallbackTag": "bal-4-1"
-        }
-      ],
-      "rules": [
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "domain": [
-            "geosite:category-ir",
-            "geosite:category-ru",
-            "geosite:cn"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "ip": [
-            "geoip:private",
-            "geoip:ir",
-            "geoip:ru",
-            "geoip:cn",
-            "geoip:vn"
-          ]
-        },
-        {
-          "type": "field",
-          "balancerTag": "balancer-4",
           "network": "tcp,udp"
         }
       ]
