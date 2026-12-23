@@ -136,21 +136,24 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "185.86.145.43",
-          "port": 7443,
-          "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+          "address": "217.16.29.65",
+          "port": 10443,
+          "id": "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "passport.yandex.ru",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "web.max.vapery.ru",
             "fingerprint": "firefox",
-            "publicKey": "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To",
-            "shortId": "190c27ae5f2e4d2c"
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "path": "/mediansk"
           }
         },
         "tag": "bal-1-5"
@@ -158,22 +161,19 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "185.86.145.43",
-          "port": 7443,
-          "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+          "address": "5.178.85.33",
+          "port": 443,
+          "id": "17213fe7-767f-40ad-8012-71721994ecd3",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
         },
         "streamSettings": {
           "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "passport.yandex.ru",
-            "fingerprint": "firefox",
-            "publicKey": "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To",
-            "shortId": "190c27ae5f2e4d2c",
-            "spiderX": "/"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vk.mensnewspaper.ru",
+            "fingerprint": "ios"
           }
         },
         "tag": "bal-1-6"
@@ -181,9 +181,9 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "185.86.145.43",
-          "port": 7443,
-          "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+          "address": "188.225.62.76",
+          "port": 443,
+          "id": "5e4ed168-fa1e-4751-9cdc-e32218ac627e",
           "encryption": "none",
           "level": 8,
           "flow": "xtls-rprx-vision"
@@ -192,10 +192,10 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "passport.yandex.ru",
-            "fingerprint": "chrome",
-            "publicKey": "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To",
-            "shortId": "190c27ae5f2e4d2c"
+            "serverName": "data-1.1984vpn.ru",
+            "fingerprint": "firefox",
+            "publicKey": "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI",
+            "shortId": "4640a2f00a8b7e02"
           }
         },
         "tag": "bal-1-7"
@@ -446,26 +446,6 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "5.178.85.33",
-          "port": 443,
-          "id": "17213fe7-767f-40ad-8012-71721994ecd3",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vk.mensnewspaper.ru",
-            "fingerprint": "ios"
-          }
-        },
-        "tag": "bal-1-19"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
           "address": "150.251.113.34",
           "port": 443,
           "id": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
@@ -482,25 +462,56 @@
             "shortId": "150a627d15154cf2"
           }
         },
+        "tag": "bal-1-19"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "37.143.15.213",
+          "port": 443,
+          "id": "401abefd-b266-4ace-90cb-a79ea9ce631a",
+          "encryption": "none",
+          "level": 8
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "node107.rushtaxi.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
         "tag": "bal-1-20"
       },
       {
         "protocol": "vless",
         "settings": {
-          "address": "47.253.226.114",
+          "address": "91.218.230.227",
           "port": 443,
-          "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+          "id": "401abefd-b266-4ace-90cb-a79ea9ce631a",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "polyarone.speedload.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
           }
         },
         "tag": "bal-1-21"
@@ -508,64 +519,28 @@
       {
         "protocol": "vless",
         "settings": {
-          "address": "47.253.226.114",
+          "address": "46.254.19.121",
           "port": 443,
-          "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+          "id": "401abefd-b266-4ace-90cb-a79ea9ce631a",
           "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
+          "level": 8
         },
         "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "polyartwo.speedload.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
           }
         },
         "tag": "bal-1-22"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "47.253.226.114",
-          "port": 443,
-          "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-          }
-        },
-        "tag": "bal-1-23"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "47.253.226.114",
-          "port": 443,
-          "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "ios",
-            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-          }
-        },
-        "tag": "bal-1-24"
       },
       {
         "protocol": "vless",
@@ -585,6 +560,50 @@
             "fingerprint": "chrome",
             "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
             "shortId": "01"
+          }
+        },
+        "tag": "bal-1-23"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "47.251.108.158",
+          "port": 443,
+          "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+          "encryption": "none",
+          "level": 8,
+          "flow": "xtls-rprx-vision"
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "qq",
+            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+            "shortId": "896f52ba2cfca903"
+          }
+        },
+        "tag": "bal-1-24"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "47.251.108.158",
+          "port": 443,
+          "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+          "encryption": "none",
+          "level": 8,
+          "flow": "xtls-rprx-vision"
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "chrome",
+            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+            "shortId": "896f52ba2cfca903"
           }
         },
         "tag": "bal-1-25"
@@ -682,7 +701,7 @@
     "stats": {}
   },
   {
-    "remarks": "🚧 | Белые списки 2 | 5",
+    "remarks": "🚧 | Белые списки 2 | 4",
     "log": {
       "loglevel": "warning"
     },
@@ -743,7 +762,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "qq",
+            "fingerprint": "ios",
             "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
             "shortId": "896f52ba2cfca903"
           }
@@ -765,56 +784,12 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-            "shortId": "896f52ba2cfca903"
-          }
-        },
-        "tag": "bal-2-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "47.251.108.158",
-          "port": 443,
-          "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "ios",
-            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-            "shortId": "896f52ba2cfca903"
-          }
-        },
-        "tag": "bal-2-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "address": "47.251.108.158",
-          "port": 443,
-          "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
-          "encryption": "none",
-          "level": 8,
-          "flow": "xtls-rprx-vision"
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
             "fingerprint": "firefox",
             "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
             "shortId": "896f52ba2cfca903"
           }
         },
-        "tag": "bal-2-4"
+        "tag": "bal-2-2"
       },
       {
         "protocol": "vless",
@@ -836,7 +811,29 @@
             "shortId": "01"
           }
         },
-        "tag": "bal-2-5"
+        "tag": "bal-2-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "188.225.38.248",
+          "port": 443,
+          "id": "31e4fb05-0b9f-4ec5-9196-3a881d5e892b",
+          "encryption": "none",
+          "level": 8,
+          "flow": "xtls-rprx-vision"
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "liderpirsger48.raha.su",
+            "fingerprint": "firefox",
+            "publicKey": "mLm7rswHgLKriLhtlvRIm0Do1rrBieZ6u3IFEcmLiA0",
+            "shortId": "2e0d013d5b340abb"
+          }
+        },
+        "tag": "bal-2-4"
       },
       {
         "protocol": "freedom",
